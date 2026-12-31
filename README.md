@@ -1,7 +1,7 @@
 # NeuroFusion-Trans
 
 **NeuroFusion-Trans: A Novel Transformer-Based EEG-EMG Fusion Model for Assistive Robotics**  
-*Accepted at IEEE Access 2025*  
+*Published in IEEE Access, 2025: [paper](https://doi.org/10.1109/ACCESS.2025.3577996)*  
 
 ---
 
@@ -93,7 +93,11 @@ This repository uses **two publicly available datasets**:
   title={NeuroFusion-Trans: A Novel Transformer-Based EEG-EMG Fusion Model for Assistive Robotics},
   author={Sultan, Tipu and Liu, Guangping and Sikorski, Pascal and Alshathri, Samah and El-Shafai, Walid and Babaiasl, Madi},
   journal={IEEE Access},
+  volume={13},
+  pages={103245--103263},
   year={2025},
-  publisher={IEEE}
+  publisher={IEEE},
+  doi={10.1109/ACCESS.2025.3577996}
 }
+```
 
